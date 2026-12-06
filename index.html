@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohit jangra portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">MJ</h1>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <span class="lets-talk">
+                <a href="#contact" class="talk-button">Let's Talk</a>
+            </span>
+
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! I'm <strong class="name">Mohit Jangra</strong>, a passionate web developer with experience in creating dynamic and responsive websites. I enjoy turning ideas into reality through code.</p>
+        <div class="portfolio-image">
+            <img src="portfolio.png" alt="Mohit Jangra">
+        </div>
+        
+    </section>
+
+    <section id="main-services">
+        <h2>Main Services</h2>
+        <div class="services-container">
+            <div class="service">
+                <h3>Web Development</h3>
+                <p>I build responsive and interactive websites using modern web technologies.</p>
+            </div>
+            <div class="service">
+                <h3>UI/UX Design</h3>
+                <p>I design user-friendly interfaces that enhance user experience.</p>
+            </div>
+            <div class="service">
+                <h3>SEO Optimization</h3>
+                <p>I optimize websites to improve their visibility on search engines.</p>
+            </div>
+        </div>
+
+    </section>
+    <section id="projects">
+        <h2 class="section-title">PROJECTS</h2>
+        <div class="projects-container">
+            <div class="project">
+                <img src="project1.jpg" alt="Project 1">
+                <h3>Portfolio website</h3>
+                <p>Description of Project 1.</p>
+            </div>
+            <div class="project">
+                <img src="project2.jpg" alt="Project 2">
+                <h3>Python Project</h3>
+                <p>Description of Project 2.</p>
+            </div>
+            <div class="project">
+                <img src="project3.jpg" alt="Project 3">
+                <h3>CORE programming</h3>
+                <p>Description of Project 3.</p>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="submit_form.php" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
